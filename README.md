@@ -12,29 +12,60 @@ Un sous-marin bricolé, un canyon beaucoup trop long, et un gratin à livrer à 
 
 ## Commandes
 
+Les boutons sont ceux d'une manette Xbox. Le jeu affiche les noms PlayStation si tu en branches une.
+
+**À la barre**
+
 | Action | Clavier et souris | Manette |
 | --- | --- | --- |
-| Gaz | W / S | RT / LT |
+| Avancer, reculer | W / S | RT / LT |
 | Tourner | A / D | Stick gauche |
 | Monter, descendre | Espace / C | Stick gauche |
-| Bouton du tableau de bord | Viser, puis clic | Viser au stick droit, puis RB |
-| Se lever, utiliser | E | X |
-| Marcher, courir, sauter | WASD, Maj, Espace | Stick gauche, L3, A |
-| Prendre, poser | Clic | RB |
-| Lancer, coup de pied | Clic droit | RT |
+| Garder la vitesse | | A |
+| Boutons du tableau de bord | Viser, puis clic | Flèches gauche et droite, puis RB |
+| Caméras, caméra suivante, phares | 1, 2, 3 | Avec les boutons du tableau |
+| Klaxon | H | B |
+| Se lever | E | X |
+
+**À pied**
+
+| Action | Clavier et souris | Manette |
+| --- | --- | --- |
+| Marcher, courir, sauter | WASD, Maj, Espace | Stick gauche, clic du stick gauche, A |
+| Utiliser, pomper | E | X |
+| Prendre un objet | Clic | RB, ou X |
+| Poser, lancer | Clic, clic droit | B, RT |
 | Changer de vue | V | Y |
-| S'effondrer sans raison | X | B |
-| Klaxon, radio | H, T | Croix gauche, croix droite |
+| S'effondrer sans raison | X | B maintenu |
 | Parler au talkie (maintenir) | B | LB |
 | Couper le micro | M | |
-| Sortir, ranger la caméra | G | Croix haut |
-| Filmer, caméra en main | R | RT ou croix bas |
-| Photo | N ou clic milieu | Clic du stick droit |
-| Zoom, caméra en main | Molette | LT, ou maintenir la croix |
-| Voir le film | L | Select, caméra en main |
-| Menu, options, debug | Échap | Start |
+| Carte | Tab | Select |
+| Menu, options, personnaliser | Échap | Start |
 
-## Jouer à plusieurs par internet (premier essai)
+**Dehors, à la nage**
+
+Va sous le panneau SORTIE, à l'arrière.
+
+| Action | Clavier et souris | Manette |
+| --- | --- | --- |
+| Sortir, rentrer | E, E maintenu | X, X maintenu |
+| Monter, descendre | Espace / C | A / B |
+| Flash | Clic | RT |
+
+**Caméra**
+
+| Action | Clavier et souris | Manette |
+| --- | --- | --- |
+| Sortir, ranger | G | Flèche haut |
+| Filmer | R | RT ou flèche bas |
+| Photo | N ou clic milieu | Clic du stick droit |
+| Voir le film | L | Select, caméra en main |
+
+## Mettre ses propres images à bord
+
+Crée un dossier « Mes images » à côté du dossier du jeu et mets-y tes images. Elles restent sur ton ordinateur, mais les joueurs de ta partie les voient.
+
+## Jouer à plusieurs par internet
 
 Jusqu'à 4 à bord, chacun chez soi.
 
