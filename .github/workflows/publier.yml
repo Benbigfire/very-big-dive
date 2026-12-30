@@ -1,0 +1,21 @@
+name: Publier une version
+# Une branche envoi-* apporte le zip en morceaux ; cette action le recolle et cree la version.
+on:
+  push:
+    branches: ['envoi-*']
+permissions:
+  contents: write
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recoller, verifier, publier
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          . envoi/infos.sh
+          cat envoi/morceau.* > "$FICHIER"
+          echo "$SHA256  $FICHIER" | sha256sum -c -
+          gh release create "$ETIQUETTE" "$FICHIER" --target main --title "$TITRE" --notes-file envoi/notes.md
