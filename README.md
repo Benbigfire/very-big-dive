@@ -34,6 +34,15 @@ Un sous-marin bricolé, un canyon beaucoup trop long, et un gratin à livrer à 
 | Voir le film | L | Select, caméra en main |
 | Menu, options, debug | Échap | Start |
 
-## Jouer à plusieurs (premier essai)
+## Jouer à plusieurs par internet (premier essai)
 
-Dans le menu, une personne choisit « Ouvrir la partie aux autres » et donne l'adresse affichée. Les autres choisissent « Rejoindre quelqu'un ». Pour l'instant, il faut être sur le même réseau.
+Jusqu'à 4 à bord, chacun chez soi.
+
+1. Chacun ouvre Steam et se connecte à son propre compte. Un compte gratuit suffit.
+2. Chacun télécharge la même version du jeu et lance `VeryBigDive.exe`.
+3. Une personne ouvre le menu et choisit « Inviter des amis ». Le jeu affiche un code à 6 chiffres.
+4. Les autres choisissent « Rejoindre un ami » et entrent le code.
+
+Steam affiche « Spacewar » pendant la partie : c'est normal.
+
+Sur le même réseau, on peut aussi jouer sans Steam : « Ouvrir sur le même réseau seulement », puis « Rejoindre un ami » avec l'adresse affichée.
