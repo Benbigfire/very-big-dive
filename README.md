@@ -28,11 +28,11 @@ Un sous-marin bricolé, un canyon beaucoup trop long, et un gratin à livrer à 
 | Parler au talkie (maintenir) | B | LB |
 | Couper le micro | M | |
 | Sortir, ranger la caméra | G | Croix haut |
-| Filmer | R | Croix bas |
+| Filmer, caméra en main | R | RT ou croix bas |
 | Photo | N ou clic milieu | Clic du stick droit |
-| Zoom | Molette | Maintenir croix haut |
-| Voir le film | L | Select |
-| Menu | Échap | Start |
+| Zoom, caméra en main | Molette | LT, ou maintenir la croix |
+| Voir le film | L | Select, caméra en main |
+| Menu, options, debug | Échap | Start |
 
 ## Jouer à plusieurs (premier essai)
 
