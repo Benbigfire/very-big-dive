@@ -25,6 +25,13 @@ Un sous-marin bricolé, un canyon beaucoup trop long, et un gratin à livrer à 
 | Changer de vue | V | Y |
 | S'effondrer sans raison | X | B |
 | Klaxon, radio | H, T | Croix gauche, croix droite |
+| Parler au talkie (maintenir) | B | LB |
+| Couper le micro | M | |
+| Sortir, ranger la caméra | G | Croix haut |
+| Filmer | R | Croix bas |
+| Photo | N ou clic milieu | Clic du stick droit |
+| Zoom | Molette | Maintenir croix haut |
+| Voir le film | L | Select |
 | Menu | Échap | Start |
 
 ## Jouer à plusieurs (premier essai)
