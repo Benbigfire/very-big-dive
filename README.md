@@ -10,6 +10,8 @@ Un sous-marin bricolé, un canyon beaucoup trop long, et un gratin à livrer à 
 2. Lance `VeryBigDive.exe`.
 3. Si Windows affiche « Windows a protégé votre ordinateur », choisis « Informations complémentaires », puis « Exécuter quand même ». Le jeu n'est pas signé.
 
+Le jeu est en français, en anglais et en espagnol : la langue se choisit dans les options.
+
 ## Commandes
 
 Les boutons sont ceux d'une manette Xbox. Le jeu affiche les noms PlayStation si tu en branches une.
@@ -56,6 +58,7 @@ Va sous le panneau SORTIE, à l'arrière.
 | Sortir, rentrer | E, E maintenu | X, X maintenu |
 | Monter, descendre | Espace / C | A / B |
 | Flash, ou souder devant la coque | Clic | RT |
+| Accrocher la chaîne, ouvrir un gros truc coincé | Clic maintenu | RT maintenu |
 
 **Caméra**
 
