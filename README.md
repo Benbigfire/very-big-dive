@@ -35,11 +35,16 @@ Les boutons sont ceux d'une manette Xbox. Le jeu affiche les noms PlayStation si
 | Utiliser, pomper | E | X |
 | Prendre un objet | Clic | RB, ou X |
 | Poser, lancer | Clic, clic droit | B, RT |
+| Changer de poche | 1, 2, 3, ou molette | Flèche bas |
+| Sortir sa carte de matelot | 4 | Flèche bas |
+| Poser l'objet de sa poche | R | B |
+| Souder une fuite | Clic | RB |
 | Changer de vue | V | Y |
 | S'effondrer sans raison | X | B maintenu |
 | Parler au talkie (maintenir) | B | LB |
 | Couper le micro | M | |
 | Carte | Tab | Select |
+| Marquer une salle, carte ouverte | Y | LT |
 | Menu, options, personnaliser | Échap | Start |
 
 **Dehors, à la nage**
@@ -50,7 +55,7 @@ Va sous le panneau SORTIE, à l'arrière.
 | --- | --- | --- |
 | Sortir, rentrer | E, E maintenu | X, X maintenu |
 | Monter, descendre | Espace / C | A / B |
-| Flash | Clic | RT |
+| Flash, ou souder devant la coque | Clic | RT |
 
 **Caméra**
 
@@ -71,9 +76,9 @@ Jusqu'à 4 à bord, chacun chez soi.
 
 1. Chacun ouvre Steam et se connecte à son propre compte. Un compte gratuit suffit.
 2. Chacun télécharge la même version du jeu et lance `VeryBigDive.exe`.
-3. Une personne ouvre le menu et choisit « Inviter des amis ». Le jeu affiche un code à 6 chiffres.
+3. Une personne ouvre le menu, puis « Jouer avec des amis » et « Inviter par internet ». Le jeu affiche un code à 6 chiffres.
 4. Les autres choisissent « Rejoindre un ami » et entrent le code.
 
 Steam affiche « Spacewar » pendant la partie : c'est normal.
 
-Sur le même réseau, on peut aussi jouer sans Steam : « Ouvrir sur le même réseau seulement », puis « Rejoindre un ami » avec l'adresse affichée.
+Sur le même réseau, on peut aussi jouer sans Steam : « Même réseau seulement », puis « Rejoindre un ami » avec l'adresse affichée.
